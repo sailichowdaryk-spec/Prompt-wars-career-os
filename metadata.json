@@ -1,0 +1,6 @@
+{
+  "name": "CAREER OS",
+  "description": "Your Future. Your Path. Your AI. An intelligent personal career companion guiding students from career confusion to career clarity.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
